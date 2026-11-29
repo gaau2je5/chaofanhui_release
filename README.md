@@ -56,6 +56,22 @@ Release 里其他的文件（`chaofanhui-X.Y.Z-*.tar.gz`、`.delta`、`update-*.
 
 0.3.0–0.3.2 不会自动更新，从这里手动下载一次新版本就行。
 
+## 问题反馈
+
+出了问题或者想要什么功能，都到 [Issues](https://github.com/gaau2je5/chaofanhui_release/issues/new/choose) 用「问题反馈」提，需要一个 GitHub 账号。
+
+应用里有「关于 → 问题反馈」的话（0.5.6 及以前的版本还没有），点它最省事：打开的反馈页已经填好版本和系统；应用还会备好一份脱敏的日志，在文件夹里选中它，把它拖进「日志和截图」一栏就行。
+
+没有这一项，或者应用打不开时，日志要自己拿。日志在这里：
+
+- **macOS**：`~/Library/Logs/com.chaofanhui.desktop/`。在 Finder 里点「前往 → 前往文件夹」，粘贴这个路径。
+- **Windows**：`%LOCALAPPDATA%\com.chaofanhui.desktop\logs\`。按 Win+R，粘贴这个路径，回车。
+- **Linux**：`$XDG_STATE_HOME/com.chaofanhui.desktop/logs/`；没设 `XDG_STATE_HOME` 时是 `~/.local/state/com.chaofanhui.desktop/logs/`。
+
+每天一个文件，名字是日期（比如 `2026-11-29.log`），最多保留 7 天。拖出问题那几天的文件就行。
+
+> **issue 是公开的，谁都能看到上传的日志和截图。** 手动拿的日志没有经过脱敏，里面有本机路径（带着你的用户名）和课程名，介意的先删掉这些再上传。登录凭据和地址里的签名在写进日志之前就去掉了；登录后读到的账号信息（手机号等）不写进日志。
+
 ## 校验
 
 每个 Release 的 SHA-256 见附件 `SHA256SUMS.txt`。

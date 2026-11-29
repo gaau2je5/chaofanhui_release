@@ -1,0 +1,46 @@
+# version 和 os 两个 id 由应用的反馈网址预填
+# （?template=feedback.yml&version=…&os=…），不能改。
+name: 问题反馈
+description: 出了问题，或者想要什么功能，都用这一个。
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 在应用的「关于」里能看到。
+      placeholder: v0.5.6
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 系统
+      description: 系统、版本和芯片。
+      placeholder: Windows 11 x64、macOS 15.2 arm64、Debian 13 KDE x64
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 出了什么问题，或者想要什么
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么复现
+      placeholder: |
+        1. 打开……
+        2. 点……
+        3. 看到……
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志和截图
+      description: |
+        在应用里点「关于 → 问题反馈」，应用会备好脱敏日志并在文件夹里选中它，把它拖进这一栏。应用里没有这一项（0.5.6 及以前）或者打不开时，按 README 的[「问题反馈」](https://github.com/gaau2je5/chaofanhui_release#问题反馈)一节手动拿。
+        **日志和截图会公开，日志里能看到课程名。**
+    validations:
+      required: false
