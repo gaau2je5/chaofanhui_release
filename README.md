@@ -58,7 +58,7 @@ Release 里其他的文件（`chaofanhui-X.Y.Z-*.tar.gz`、`.delta`、`update-*.
 
 ## 问题反馈
 
-出了问题或者想要什么功能，都到 [Issues](https://github.com/gaau2je5/chaofanhui_release/issues/new/choose) 用「问题反馈」提，需要一个 GitHub 账号。
+出了问题或者想要什么功能，都到 [Issues](https://github.com/gaau2je5/chaofanhui_release/issues/new/choose) 用「问题反馈」提，需要一个 GitHub 账号：没登录时会先跳到 GitHub 的登录页，登录后再回到反馈页。
 
 应用里有「关于 → 问题反馈」的话（0.5.6 及以前的版本还没有），点它最省事：打开的反馈页已经填好版本和系统；应用还会备好一份脱敏的日志，在文件夹里选中它，把它拖进「日志和截图」一栏就行。
 
